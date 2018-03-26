@@ -1,3 +1,0 @@
-Se me ha ocurrido una idea para implementar habilidades sin tener que depender de animaciones que encontremos, que es encontrar habilidades que "solo" dependan de programación, se me han ocurrido de momento
-* Manipular el tiempo: hacer que vaya más lento, que nuestro personaje vaya más rápido, retroceder, etc
-* Manipular la IA: algo estilo truco mental para que los enemigos se confundan, dejar señuelos, ...
