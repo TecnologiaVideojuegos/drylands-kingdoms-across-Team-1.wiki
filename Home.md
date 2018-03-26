@@ -6,6 +6,9 @@
 
 proponer y a votar.
 
+***
+
+
 ## Mecanica: 
 
 Estilo boi, movimiento libre, perspectiva aerea, atacar con el raton.
