@@ -3,10 +3,10 @@
 ***
 
 ## Marino Tejedor Romero  
-Jefe proyecto/programador/narrativa
+**Puesto:** Jefe proyecto/programador/narrativa
 ## David Valdelvira Sánchez 
-Programador
+**Puesto:** Programador
 ## Adrián Sánchez Castaño 
-Programador
+**Puesto:** Programador
 ## Álvaro de las Heras Fernández
- Sonido/grafico/programador
+ **Puesto:** Sonido/grafico/programador
